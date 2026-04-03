@@ -67,6 +67,17 @@ func KeycloakService_EngineVersion_V26_3_2() KeycloakService_EngineVersion {
 	return returns
 }
 
+func KeycloakService_EngineVersion_V26_5_2() KeycloakService_EngineVersion {
+	_init_.Initialize()
+	var returns KeycloakService_EngineVersion
+	_jsii_.StaticGet(
+		"@cdklabs/cdk-proserve-lib.patterns.KeycloakService.EngineVersion",
+		"V26_5_2",
+		&returns,
+	)
+	return returns
+}
+
 func (k *jsiiProxy_KeycloakService_EngineVersion) Is(keycloak KeycloakService_EngineVersion) *bool {
 	if err := k.validateIsParameters(keycloak); err != nil {
 		panic(err)
